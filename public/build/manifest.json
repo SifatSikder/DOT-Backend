@@ -1,0 +1,85 @@
+{
+  "_index-357c7153.js": {
+    "css": [
+      "assets/index-41045d4d.css"
+    ],
+    "file": "assets/index-357c7153.js",
+    "imports": [
+      "_sweetalert2.min-28c8fe86.js"
+    ]
+  },
+  "_sweetalert2.all-f7a113aa.js": {
+    "file": "assets/sweetalert2.all-f7a113aa.js",
+    "imports": [
+      "_sweetalert2.min-28c8fe86.js"
+    ]
+  },
+  "_sweetalert2.min-28c8fe86.js": {
+    "css": [
+      "assets/sweetalert2-4faacf17.css"
+    ],
+    "file": "assets/sweetalert2.min-28c8fe86.js"
+  },
+  "index.css": {
+    "file": "assets/index-41045d4d.css",
+    "src": "index.css"
+  },
+  "resources/js/admin/app.css": {
+    "file": "assets/app-ef68abae.css",
+    "src": "resources/js/admin/app.css"
+  },
+  "resources/js/admin/app.js": {
+    "css": [
+      "assets/app-ef68abae.css"
+    ],
+    "file": "assets/app-c55b0cb3.js",
+    "imports": [
+      "_sweetalert2.min-28c8fe86.js",
+      "_index-357c7153.js",
+      "_sweetalert2.all-f7a113aa.js"
+    ],
+    "isEntry": true,
+    "src": "resources/js/admin/app.js"
+  },
+  "resources/js/bot_evaluation/risk.js": {
+    "file": "assets/risk-104a7fc5.js",
+    "imports": [
+      "_sweetalert2.min-28c8fe86.js"
+    ],
+    "isEntry": true,
+    "src": "resources/js/bot_evaluation/risk.js"
+  },
+  "resources/js/portal/portal.js": {
+    "file": "assets/portal-25e772bb.js",
+    "imports": [
+      "_sweetalert2.min-28c8fe86.js",
+      "_sweetalert2.all-f7a113aa.js",
+      "_index-357c7153.js"
+    ],
+    "isEntry": true,
+    "src": "resources/js/portal/portal.js"
+  },
+  "resources/js/risk_evaluation/risk.js": {
+    "file": "assets/risk-fa6e5c43.js",
+    "imports": [
+      "_sweetalert2.min-28c8fe86.js",
+      "_sweetalert2.all-f7a113aa.js"
+    ],
+    "isEntry": true,
+    "src": "resources/js/risk_evaluation/risk.js"
+  },
+  "resources/scss/admin/style.scss": {
+    "file": "assets/style-4b78c338.css",
+    "isEntry": true,
+    "src": "resources/scss/admin/style.scss"
+  },
+  "resources/scss/front/style.scss": {
+    "file": "assets/style-3423126f.css",
+    "isEntry": true,
+    "src": "resources/scss/front/style.scss"
+  },
+  "sweetalert2.css": {
+    "file": "assets/sweetalert2-4faacf17.css",
+    "src": "sweetalert2.css"
+  }
+}
